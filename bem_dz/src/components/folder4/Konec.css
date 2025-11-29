@@ -1,0 +1,83 @@
+.order-wrapper {
+  position: relative;
+  padding: 80px 20px;
+  display: flex;
+  justify-content: center;
+   background-color: #081130;
+}
+
+.order-wrapper img{
+    width: 120px;
+    height: 120px;
+}
+
+.decor {
+  position: absolute;
+  width: 120px;
+  opacity: 0.8;
+  z-index: -1;
+}
+.decor-decor-right{
+    position: absolute;
+    right: 270px;
+}
+.decor-decor-rightt{
+    position: absolute;
+    right: 270px;
+    top: 10px;
+}
+.decor-decor-left{
+    position: absolute;
+      right: 1000px;
+      top: 20px;
+}
+.decor-decor-leftt{
+    position: absolute;
+      right: 1000px;
+      top: 230px;
+}
+.order-card {
+  background: #ffffff;
+  padding: 40px 60px;
+  border-radius: 16px;
+  max-width: 800px;
+  text-align: center;
+  box-shadow: 0 10px 30px rgba(0,0,0,0.2);
+  margin-right: 40px;
+}
+
+.order-title {
+  font-size: 26px;
+  margin-bottom: 10px;
+  font-weight: 600;
+}
+
+.order-subtitle {
+  font-size: 16px;
+  color: #555;
+  margin-bottom: 28px;
+}
+
+.order-form {
+  display: flex;
+  justify-content: center;
+  gap: 20px;
+}
+
+.order-input {
+  width: 260px;
+  padding: 12px 16px;
+  border-radius: 8px;
+  border: 1px solid #ccc;
+  font-size: 15px;
+}
+
+.order-btn {
+  background: #ffd500;
+  border: none;
+  padding: 12px 22px;
+  font-size: 16px;
+  border-radius: 8px;
+  cursor: pointer;
+  font-weight: 600;
+}

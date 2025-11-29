@@ -1,0 +1,21 @@
+.cont{
+    max-width: 1500px;
+    margin: auto;
+    font-size: 10px;
+}
+
+.keksis{
+    padding-left: 550px;
+    padding-top: 8px;
+    font-weight: 100;
+}
+.Gallery img{
+    width: 474px;
+    height: 420px;
+}
+.Gallery{
+    display: grid;
+    grid-template-columns: repeat(3,1fr);
+    max-width: 900px;
+    gap: 1px;
+}
